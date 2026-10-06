@@ -1,4 +1,4 @@
-Making a event badge - Anthony G. - garciassolutions@gmail.com -- Event space in NYC @  https://matka.nyc
+Making an event badge - Anthony G. - garciassolutions@gmail.com -- Event space in NYC @  https://matka.nyc
 
 1. Setup + Component picks
 - The overall design was very straight forward, create a event badge with a cassette front, and designated artwork for the back -- be creative.
